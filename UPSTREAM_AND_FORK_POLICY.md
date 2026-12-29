@@ -2,7 +2,7 @@
 
 ## 1. Upstream Origin
 - **Upstream Repository:** [minio/kms-go](https://github.com/minio/kms-go)
-- **License:** Apache-2.0 (preserved in `LICENSE`)
+- **License:** AGPL-3.0 (preserved in `LICENSE`)
 - **Original Copyright & Attribution:** All upstream copyright notices and contributor attributions remain intact.
 
 ## 2. Purpose of the `@lgcorzo` Maintained Fork

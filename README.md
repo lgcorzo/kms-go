@@ -1,4 +1,4 @@
-Maintained fork of [minio/kms-go](https://github.com/minio/kms-go). It applies security patches and maintenance fixes on top of upstream. Part of the [Dark Gravity](https://github.com/lgcorzo/rust_CACD_autonomous_factory) factory. License: Apache-2.0.
+Maintained fork of [minio/kms-go](https://github.com/minio/kms-go). It applies security patches and maintenance fixes on top of upstream. Part of the [Dark Gravity](https://github.com/lgcorzo/rust_CACD_autonomous_factory) factory. License: AGPL-3.0.
 
 # @lgcorzo/kms-go — Sovereign Cryptographic KMS & KES Go SDKs
 

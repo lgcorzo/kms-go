@@ -127,53 +127,20 @@ func main() {
    - Ensures full compliance with EU AI Act data protection rules, SOC 2 Type II auditability, and ISO 25059 AI lifecycle standards.
 
 4. **100% Ecosystem Interoperability**
-   - Seamless compatibility with all 38 repositories in the `@lgcorzo` Sovereign MinIO Ecosystem (Server, KES, Operator, DirectPV, MC, Console, and SIMD hardware acceleration primitives).
+   - Seamless compatibility with the `@lgcorzo` Sovereign Storage & Dark Gravity ecosystem (Server, KES, Operator, DirectPV, MC, Console, and SIMD hardware acceleration primitives).
 
 ---
 
-## Sovereign MinIO Ecosystem (38 Repositories)
+<!--DG:ECOSYSTEM-POINTER-->
+## Dark Gravity & Sovereign Storage Ecosystem
 
-The table below outlines the 38 interconnected repositories maintained under `@lgcorzo`:
+This repository is an actively maintained component of the **@lgcorzo Sovereign Storage & Dark Gravity Portfolio** (`63` public repositories: `61` active + `2` archived; `22` non-fork + `41` forks, with `lgcorzo/kes` archived `FROZEN_READONLY`).
 
-| Category | Repository | Description |
-| :--- | :--- | :--- |
-| **Core Storage** | `lgcorzo/minio` | High-performance, S3-compatible sovereign object storage server |
-| | `lgcorzo/minio-go` | Official Go client SDK for MinIO S3 API |
-| | `lgcorzo/madmin-go` | Go administration client SDK for MinIO clusters |
-| | `lgcorzo/mc` | MinIO Client CLI tool for data management |
-| **Security & KMS** | `lgcorzo/kes` | High-performance Key Encryption Service |
-| | `lgcorzo/kms-go` | Go SDKs for KMS and KES key management & envelope encryption |
-| | `lgcorzo/dser` | Dynamic security enforcement & policy engine |
-| | `lgcorzo/sidekick` | High-availability sidecar proxy for MinIO endpoints |
-| **Kubernetes & Cloud Native** | `lgcorzo/operator` | MinIO Kubernetes Operator for cloud-native orchestration |
-| | `lgcorzo/directpv` | CSI plugin for direct-attached local storage provisioner |
-| | `lgcorzo/console` | Web-based management console UI for MinIO |
-| | `lgcorzo/minio-hs` | High-density storage management utilities |
-| **SIMD & Acceleration** | `lgcorzo/sha256-simd` | AVX512/ARM64 SIMD accelerated SHA-256 implementation |
-| | `lgcorzo/blake2b-simd` | SIMD-accelerated BLAKE2b hashing primitives |
-| | `lgcorzo/siphash-go` | Fast SIMD-optimized SipHash implementation |
-| | `lgcorzo/highwayhash` | High-throughput HighwayHash checksum library |
-| | `lgcorzo/md5-simd` | SIMD-accelerated MD5 implementation |
-| | `lgcorzo/dsimd` | Dynamic SIMD dispatch & detection helper |
-| | `lgcorzo/simdjson-go` | SIMD-accelerated JSON parser for Go |
-| **Networking & I/O** | `lgcorzo/mux` | High-efficiency HTTP/TCP multiplexer |
-| | `lgcorzo/pkg` | Shared core utility packages and platform helpers |
-| | `lgcorzo/s3-check` | Automated S3 API conformance test suite |
-| | `lgcorzo/s3-benchmark` | High-throughput S3 benchmarking suite |
-| | `lgcorzo/warp` | S3 performance benchmarking and stress-testing tool |
-| **Eventing & Messaging** | `lgcorzo/nats-server` | High-performance NATS messaging server |
-| | `lgcorzo/nats-streaming-server` | Streaming server for event-driven storage workflows |
-| | `lgcorzo/stan.go` | Go client library for NATS Streaming |
-| | `lgcorzo/nats.go` | Go client library for NATS core messaging |
-| **Utilities & Data Formats** | `lgcorzo/compress` | High-speed compression library (S2, zstd, deflate) |
-| | `lgcorzo/zip` | Streaming ZIP archive manipulation library |
-| | `lgcorzo/dsnet` | Distributed storage networking utilities |
-| | `lgcorzo/freeloader` | Dynamic data prefetching and caching daemon |
-| | `lgcorzo/parquet-go` | Parquet columnar storage format library |
-| | `lgcorzo/csv-go` | High-performance CSV reader/writer primitives |
-| | `lgcorzo/jsonparser` | Zero-allocation JSON parser |
-| | `lgcorzo/ldap` | LDAP authentication integration library |
-| | `lgcorzo/certgen` | Zero-dependency TLS certificate generation tool |
+Rather than duplicating the full multi-repository catalog inside each fork, the canonical, CI-verified repository map and fork governance policy are maintained in one place:
+- **Canonical Repository Map**: <https://lgcorzo.github.io/REPOSITORIES.md>
+- **Fork Governance & Policy**: <https://lgcorzo.github.io/fork-policy.html>
+- **Unified Ecosystem Portal**: <https://lgcorzo.github.io/start-here/>
+<!--/DG:ECOSYSTEM-POINTER-->
 
 ---
 

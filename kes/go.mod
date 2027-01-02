@@ -1,6 +1,6 @@
 module github.com/lgcorzo/kms-go/kes
 
-go 1.26.9
+go 1.26.12
 
 require (
 	aead.dev/mem v0.2.0
